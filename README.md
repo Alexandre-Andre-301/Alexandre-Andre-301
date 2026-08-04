@@ -61,7 +61,7 @@
 
 
 - 💼 **LinkedIn:** [alexandre-andré](https://www.linkedin.com/in/alexandre-andr%C3%A9-058044294/)
-- 🌐 **Portfolio:** [alexandre-andre-301.github.io](https://alexandre-andre-301.github.io/Meu-Portifolio/)
+- 🌐 **Portfolio:** [alexandre-andre-301.github.io]([https://alexandre-andre-301.github.io/Meu-Portifolio/](https://alexandre-andre-portfolio.vercel.app/))
 - 📩 **Secure Email:** [alexandresjandre301@gmail.com](mailto:alexandresjandre301@gmail.com)
 
 ### ⚡ Threat Intel
