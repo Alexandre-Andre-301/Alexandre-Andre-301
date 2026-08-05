@@ -1,6 +1,6 @@
 # 0xAlexandre André 🛡️
 
-### Fullstack Developer & Cyber Security Intern
+### Backend Developer & Cyber Security Intern
 
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&width=500&lines=System+Breaker.+System+Builder.;Web+Pentesting+%26+Research;Python+%26+JavaScript+Developer" alt="Typing SVG" />
