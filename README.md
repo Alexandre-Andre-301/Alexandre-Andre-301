@@ -80,26 +80,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-### ♟️ ChessLab
-
-A chess analysis platform focused on helping players understand their games and improve through data.
-
-**Stack:** React · TypeScript · FastAPI · PostgreSQL · TanStack Query · Zustand
-
-> Turning chess games into actionable insights.
-
----
-
-### 🎓 Right Way
-
-A platform designed to help secondary-school students discover higher-education paths and make better academic decisions.
-
-**Stack:** React · TypeScript · FastAPI · SQLAlchemy · PostgreSQL
-
----
-
 ## 📊 GitHub Activity
 
 <table width="100%" border="0" cellspacing="0" cellpadding="0">
