@@ -13,10 +13,10 @@
 * 🎓 **Estudante:** Gestão de Sistemas Informáticos — Luanda, Angola
 * 💻 **Foco atual:** Backend Development, Web Development & Secure Software
 * 🛡️ **Objetivo:** Tornar-me um profissional de Cybersecurity especializado em Web Pentesting
-* 🐍 **Backend:** Python, FastAPI, Flask
+* 🐍 **Backend:** Python, FastAPI, Flask, PHP Laravel
 * ⚛️ **Frontend:** React, TypeScript
 * 🔐 **Security:** OWASP Top 10, Web Security & Vulnerability Analysis
-* 🐧 **Environment:** Linux / Xubuntu
+* 🐧 **Environment:** Linux / Kali Linux
 * ♟️ **Extra:** Chess player & problem solver
 
 > **"To protect a system, you first need to understand how to build it — and then how to break it."**
@@ -46,10 +46,11 @@
 ## 🏗️ Backend & Web Development
 
 ### Backend
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge\&logo=laravel\&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge\&logo=pydantic\&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge\&logo=sqlalchemy\&logoColor=white)
 
